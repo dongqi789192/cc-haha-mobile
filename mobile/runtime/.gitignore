@@ -1,0 +1,4 @@
+# Downloaded sources, build work trees and bundled runtime outputs
+.cache/
+.work/
+out/
